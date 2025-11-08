@@ -1,0 +1,13 @@
+.idea
+generated
+terraformer*
+aliterraformer
+cmd/tmp
+.DS_Store
+.terraform
+.vscode
+terraform.tfstate
+terraform.tfstate.backup
+init.tf
+vendor/
+ssl_certificate.tf
